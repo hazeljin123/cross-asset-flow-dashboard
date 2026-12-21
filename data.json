@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T02:03:48+08:00",
+  "updated_at": "2026-12-22T04:24:09+08:00",
   "as_of": "【2026-12-22（周二）自动取数】新浪财经期货/指数/外汇日K与快照 + Gate.io 现货 24h + 东财行业资金流（best-effort）。股票方向用宽基指数、债券用国债期货、外汇用汇率、商品用主力合约、加密用24h涨跌，均为代理信号；正=流入/上涨(红)，负=流出/下跌(绿)。",
   "legend": {
     "real": "真实资金流数据（东财行业主力净流入，接口可用时）",
@@ -121,7 +121,7 @@
         }
       ],
       "prev": {
-        "strength": 68,
+        "strength": 60,
         "direction": "long"
       }
     },
@@ -169,8 +169,8 @@
         }
       ],
       "prev": {
-        "strength": 47,
-        "direction": "long"
+        "strength": 29,
+        "direction": "short"
       }
     },
     "fx": {
@@ -186,13 +186,13 @@
       "subsectors": [
         {
           "name": "欧元/美元",
-          "value": 0.32,
-          "note": "欧元/美元：涨0.32%（收盘口径）"
+          "value": 0.29,
+          "note": "欧元/美元：涨0.29%（收盘口径）"
         },
         {
           "name": "英镑/美元",
-          "value": 0.02,
-          "note": "英镑/美元：涨0.02%（收盘口径）"
+          "value": -0.01,
+          "note": "英镑/美元：跌0.01%（收盘口径）"
         },
         {
           "name": "澳元/美元",
@@ -206,22 +206,22 @@
         },
         {
           "name": "美元/瑞郎",
-          "value": -0.39,
-          "note": "美元/瑞郎：跌0.39%（收盘口径）"
+          "value": -0.32,
+          "note": "美元/瑞郎：跌0.32%（收盘口径）"
         },
         {
           "name": "美元/离岸人民币",
-          "value": -0.03,
-          "note": "美元/离岸人民币：跌0.03%（收盘口径）"
+          "value": -0.02,
+          "note": "美元/离岸人民币：跌0.02%（收盘口径）"
         },
         {
           "name": "美元指数 DXY",
-          "value": -0.2,
-          "note": "美元指数：跌0.20%（收盘口径）"
+          "value": -0.18,
+          "note": "美元指数：跌0.18%（收盘口径）"
         }
       ],
       "prev": {
-        "strength": 44,
+        "strength": 41,
         "direction": "short"
       }
     },
@@ -488,8 +488,8 @@
         }
       ],
       "prev": {
-        "strength": 45,
-        "direction": "short"
+        "strength": 49,
+        "direction": "neutral"
       }
     },
     "crypto": {
@@ -506,62 +506,62 @@
         {
           "name": "比特币",
           "code": "BTC",
-          "value": -3.94,
-          "change": -3.94,
-          "note": "比特币：24h 跌3.94%"
+          "value": -4.51,
+          "change": -4.51,
+          "note": "比特币：24h 跌4.51%"
         },
         {
           "name": "以太坊",
           "code": "ETH",
-          "value": -4.31,
-          "change": -4.31,
-          "note": "以太坊：24h 跌4.31%"
+          "value": -5.19,
+          "change": -5.19,
+          "note": "以太坊：24h 跌5.19%"
         },
         {
           "name": "Solana",
           "code": "SOL",
-          "value": -4.69,
-          "change": -4.69,
-          "note": "Solana：24h 跌4.69%"
+          "value": -5.48,
+          "change": -5.48,
+          "note": "Solana：24h 跌5.48%"
         },
         {
           "name": "瑞波币",
           "code": "XRP",
-          "value": -4.54,
-          "change": -4.54,
-          "note": "瑞波币：24h 跌4.54%"
+          "value": -4.85,
+          "change": -4.85,
+          "note": "瑞波币：24h 跌4.85%"
         },
         {
           "name": "币安币",
           "code": "BNB",
-          "value": -2.85,
-          "change": -2.85,
-          "note": "币安币：24h 跌2.85%"
+          "value": -3.41,
+          "change": -3.41,
+          "note": "币安币：24h 跌3.41%"
         },
         {
           "name": "狗狗币",
           "code": "DOGE",
-          "value": -3.55,
-          "change": -3.55,
-          "note": "狗狗币：24h 跌3.55%"
+          "value": -4.58,
+          "change": -4.58,
+          "note": "狗狗币：24h 跌4.58%"
         },
         {
           "name": "艾达币",
           "code": "ADA",
-          "value": -5.62,
-          "change": -5.62,
-          "note": "艾达币：24h 跌5.62%"
+          "value": -6.95,
+          "change": -6.95,
+          "note": "艾达币：24h 跌6.95%"
         },
         {
           "name": "雪崩",
           "code": "AVAX",
-          "value": -4.73,
-          "change": -4.73,
-          "note": "雪崩：24h 跌4.73%"
+          "value": -5.35,
+          "change": -5.35,
+          "note": "雪崩：24h 跌5.35%"
         }
       ],
       "prev": {
-        "strength": 58,
+        "strength": 5,
         "direction": "short"
       }
     }
