@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T01:54:37+08:00",
+  "updated_at": "2026-12-26T23:02:32+08:00",
   "as_of": "【2026-12-26（周六）自动取数】新浪财经期货/指数/外汇日K与快照 + Gate.io 现货 24h + 东财行业资金流（best-effort）。股票方向用宽基指数、债券用国债期货、外汇用汇率、商品用主力合约、加密用24h涨跌，均为代理信号；正=流入/上涨(红)，负=流出/下跌(绿)。",
   "legend": {
     "real": "真实资金流数据（东财行业主力净流入，接口可用时）",
@@ -211,8 +211,8 @@
         },
         {
           "name": "美元/离岸人民币",
-          "value": 0.07,
-          "note": "美元/离岸人民币：涨0.07%（收盘口径）"
+          "value": 0.08,
+          "note": "美元/离岸人民币：涨0.08%（收盘口径）"
         },
         {
           "name": "美元指数 DXY",
@@ -497,7 +497,7 @@
       "signal": "proxy",
       "direction": "short",
       "direction_cn": "流出",
-      "strength": 25,
+      "strength": 21,
       "strength_cn": "偏弱",
       "summary": "12-26 加密：主要币种普跌（Gate.io 24h）。",
       "sub_title": "主流币种 24h 涨跌幅（%，Gate.io 现货）",
@@ -506,68 +506,68 @@
         {
           "name": "比特币",
           "code": "BTC",
-          "value": -0.29,
-          "change": -0.29,
-          "note": "比特币：24h 跌0.29%"
+          "value": -0.41,
+          "change": -0.41,
+          "note": "比特币：24h 跌0.41%"
         },
         {
           "name": "以太坊",
           "code": "ETH",
-          "value": 0.02,
-          "change": 0.02,
-          "note": "以太坊：24h 涨0.02%"
+          "value": -0.07,
+          "change": -0.07,
+          "note": "以太坊：24h 跌0.07%"
         },
         {
           "name": "Solana",
           "code": "SOL",
-          "value": -0.09,
-          "change": -0.09,
-          "note": "Solana：24h 跌0.09%"
+          "value": -1.87,
+          "change": -1.87,
+          "note": "Solana：24h 跌1.87%"
         },
         {
           "name": "瑞波币",
           "code": "XRP",
-          "value": -0.4,
-          "change": -0.4,
-          "note": "瑞波币：24h 跌0.40%"
+          "value": -1.22,
+          "change": -1.22,
+          "note": "瑞波币：24h 跌1.22%"
         },
         {
           "name": "币安币",
           "code": "BNB",
-          "value": -0.19,
-          "change": -0.19,
-          "note": "币安币：24h 跌0.19%"
+          "value": -0.04,
+          "change": -0.04,
+          "note": "币安币：24h 跌0.04%"
         },
         {
           "name": "狗狗币",
           "code": "DOGE",
-          "value": -1.48,
-          "change": -1.48,
-          "note": "狗狗币：24h 跌1.48%"
+          "value": -1.75,
+          "change": -1.75,
+          "note": "狗狗币：24h 跌1.75%"
         },
         {
           "name": "艾达币",
           "code": "ADA",
-          "value": -2.15,
-          "change": -2.15,
-          "note": "艾达币：24h 跌2.15%"
+          "value": -2.05,
+          "change": -2.05,
+          "note": "艾达币：24h 跌2.05%"
         },
         {
           "name": "雪崩",
           "code": "AVAX",
-          "value": -1.83,
-          "change": -1.83,
-          "note": "雪崩：24h 跌1.83%"
+          "value": -3.37,
+          "change": -3.37,
+          "note": "雪崩：24h 跌3.37%"
         }
       ],
       "prev": {
-        "strength": 21,
+        "strength": 25,
         "direction": "short"
       }
     }
   },
   "cross_asset": {
-    "rotation_cn": "1.外汇(47,中性)　2.大宗商品(33,流出)　3.债券(29,流出)　4.加密货币(25,流出)　5.股票(20,流出)",
+    "rotation_cn": "1.外汇(47,中性)　2.大宗商品(33,流出)　3.债券(29,流出)　4.加密货币(21,流出)　5.股票(20,流出)",
     "intra_themes": [
       {
         "label": "股票",
@@ -606,7 +606,7 @@
       },
       {
         "title": "商品 vs 加密",
-        "detail": "商品流出（33）、加密流出（25）。"
+        "detail": "商品流出（33）、加密流出（21）。"
       }
     ],
     "narrative": "",
