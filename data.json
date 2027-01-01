@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T00:51:19+08:00",
+  "updated_at": "2027-01-02T02:59:13+08:00",
   "as_of": "【2027-01-02（周六）自动取数】新浪财经期货/指数/外汇日K与快照 + Gate.io 现货 24h + 东财行业资金流（best-effort）。股票方向用宽基指数、债券用国债期货、外汇用汇率、商品用主力合约、加密用24h涨跌，均为代理信号；正=流入/上涨(红)，负=流出/下跌(绿)。",
   "legend": {
     "real": "真实资金流数据（东财行业主力净流入，接口可用时）",
@@ -221,8 +221,8 @@
         }
       ],
       "prev": {
-        "strength": 59,
-        "direction": "long"
+        "strength": 41,
+        "direction": "short"
       }
     },
     "commodity": {
@@ -497,7 +497,7 @@
       "signal": "proxy",
       "direction": "long",
       "direction_cn": "流入",
-      "strength": 80,
+      "strength": 74,
       "strength_cn": "偏强",
       "summary": "01-02 加密：主要币种普涨（Gate.io 24h）。",
       "sub_title": "主流币种 24h 涨跌幅（%，Gate.io 现货）",
@@ -506,68 +506,68 @@
         {
           "name": "比特币",
           "code": "BTC",
-          "value": 0.15,
-          "change": 0.15,
-          "note": "比特币：24h 涨0.15%"
+          "value": -0.24,
+          "change": -0.24,
+          "note": "比特币：24h 跌0.24%"
         },
         {
           "name": "以太坊",
           "code": "ETH",
-          "value": 1.8,
-          "change": 1.8,
-          "note": "以太坊：24h 涨1.80%"
+          "value": 2.08,
+          "change": 2.08,
+          "note": "以太坊：24h 涨2.08%"
         },
         {
           "name": "Solana",
           "code": "SOL",
-          "value": 2.39,
-          "change": 2.39,
-          "note": "Solana：24h 涨2.39%"
+          "value": 2.51,
+          "change": 2.51,
+          "note": "Solana：24h 涨2.51%"
         },
         {
           "name": "瑞波币",
           "code": "XRP",
-          "value": 2.15,
-          "change": 2.15,
-          "note": "瑞波币：24h 涨2.15%"
+          "value": 1.79,
+          "change": 1.79,
+          "note": "瑞波币：24h 涨1.79%"
         },
         {
           "name": "币安币",
           "code": "BNB",
-          "value": 0.86,
-          "change": 0.86,
-          "note": "币安币：24h 涨0.86%"
+          "value": 0.43,
+          "change": 0.43,
+          "note": "币安币：24h 涨0.43%"
         },
         {
           "name": "狗狗币",
           "code": "DOGE",
-          "value": 0.39,
-          "change": 0.39,
-          "note": "狗狗币：24h 涨0.39%"
+          "value": 0.21,
+          "change": 0.21,
+          "note": "狗狗币：24h 涨0.21%"
         },
         {
           "name": "艾达币",
           "code": "ADA",
-          "value": 3.37,
-          "change": 3.37,
-          "note": "艾达币：24h 涨3.37%"
+          "value": 3.58,
+          "change": 3.58,
+          "note": "艾达币：24h 涨3.58%"
         },
         {
           "name": "雪崩",
           "code": "AVAX",
-          "value": 3.27,
-          "change": 3.27,
-          "note": "雪崩：24h 涨3.27%"
+          "value": 2.87,
+          "change": 2.87,
+          "note": "雪崩：24h 涨2.87%"
         }
       ],
       "prev": {
-        "strength": 69,
+        "strength": 80,
         "direction": "long"
       }
     }
   },
   "cross_asset": {
-    "rotation_cn": "1.加密货币(80,流入)　2.股票(79,流入)　3.大宗商品(69,流入)　4.外汇(41,流出)　5.债券(28,流出)",
+    "rotation_cn": "1.股票(79,流入)　2.加密货币(74,流入)　3.大宗商品(69,流入)　4.外汇(41,流出)　5.债券(28,流出)",
     "intra_themes": [
       {
         "label": "股票",
@@ -590,11 +590,11 @@
         "theme": "01-02 加密：主要币种普涨（Gate.io 24h）。"
       }
     ],
-    "thesis": "01-02 资金强度：加密货币居前（80/100，流入），债券靠后（28/100，流出）。",
+    "thesis": "01-02 资金强度：股票居前（79/100，流入），债券靠后（28/100，流出）。",
     "threads": [
       {
-        "title": "领涨：加密货币",
-        "detail": "01-02 加密：主要币种普涨（Gate.io 24h）。"
+        "title": "领涨：股票",
+        "detail": "01-02 A股：上涨，宽基指数平均涨。"
       },
       {
         "title": "垫底：债券",
@@ -606,7 +606,7 @@
       },
       {
         "title": "商品 vs 加密",
-        "detail": "商品流入（69）、加密流入（80）。"
+        "detail": "商品流入（69）、加密流入（74）。"
       }
     ],
     "narrative": "",
